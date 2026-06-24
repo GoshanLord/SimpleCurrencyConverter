@@ -1,0 +1,15 @@
+type: remote_edu
+custom_name: Loop it!
+files:
+  - name: main.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/231/stages/1160/implement#comment
+check_profile: hyperskill_node_javascript
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Wed, 24 Jun 2026 17:21:22 UTC"
+record: -1

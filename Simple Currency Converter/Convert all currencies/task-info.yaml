@@ -1,0 +1,30 @@
+type: remote_edu
+files:
+  - name: main.js
+    visible: true
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/231/stages/1159/implement#comment
+check_profile: hyperskill_node_javascript
+status: Failed
+feedback:
+  message: |-
+    Wrong answer in test #1
+
+    Your output should be like in the example!
+
+    Please find below the output of your program during this failed test.
+
+    ---
+
+    Welcome to Currency Converter!
+    1 USD equals 1 USD
+    1 USD equals 113.5 JPY
+    1 USD equals 0.89 EUR
+    1 USD equals 74.36 RUB
+    1 USD equals 0.75 GBP
+    What do you want to do?
+    1-Convert currencies 2-Exit program
+  time: "Wed, 24 Jun 2026 17:14:41 UTC"
+record: -1
